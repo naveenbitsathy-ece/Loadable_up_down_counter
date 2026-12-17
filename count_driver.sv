@@ -23,6 +23,7 @@ end
         fork
             forever begin
                 gen2dr.get(data2drv);
+                data2drv.display("DRIVER RECEIVED");
                 drive();
             end
         join_none
