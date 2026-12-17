@@ -30,13 +30,6 @@ class count_model;
 
 
 
-
-$display("REFERENCE: TIME=%0t INPUT_UP_DOWN=%b LOAD=%b RESET=%b EXPECTED=%0d",
-         $time, model_counter.up_down, model_counter.load,
-         model_counter.resetn, ref_count);
-
-
-
     endtask
 
     virtual task start();
