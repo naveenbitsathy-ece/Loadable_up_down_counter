@@ -2,7 +2,7 @@ module counter (
     input clock,
     input [3:0] din,
     input load,
-    input up_down, 
+    input up_down,
     input resetn,
     output reg[3:0] count
        );
