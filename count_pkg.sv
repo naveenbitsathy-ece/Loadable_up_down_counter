@@ -1,5 +1,5 @@
 package count_pkg;
-    int no_of_transactions = 1;
+
 
     `include "count_trans.sv"
     `include "count_gen.sv"
