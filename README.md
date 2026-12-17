@@ -263,7 +263,8 @@ Loadable_up_down_counter/
 
 ## About owner
 
-  Naveenraj – [ Linkdin](https://www.linkedin.com/in/naveenraj07/)
+  Naveenraj Senthilkumar[Linkdin](https://www.linkedin.com/in/naveenraj07/)
+  [Github](https://github.com/naveenbitsathy-ece)
 
 **Project:** Verification of 4-Bit Synchronous Loadable Up-Down Counter  
 **HDL:** Verilog and SystemVerilog  
