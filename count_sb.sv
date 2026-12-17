@@ -46,5 +46,4 @@ class count_sb;
         $display("Data failed   = %0d", data_failed);
     endfunction
 
-endclass
-
+endclass 
