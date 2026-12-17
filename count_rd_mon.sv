@@ -7,26 +7,25 @@ class count_rd_mon;
         this.mon2sb = mon2sb;
     endfunction
 
-
-
 virtual task monitor();
+
     count_trans rd_data;
 
-    // Skip the initial counter value before the
-    // first driven transaction reaches the DUT.
-    @(rdmon_if.rd_cb);
-
     forever begin
+
         rd_data = new();
 
         @(rdmon_if.rd_cb);
+
         rd_data.count = rdmon_if.rd_cb.count;
 
-        $display("RD_MON: TIME=%0t ACTUAL_COUNT=%0d",
+        $display("READ MONITOR: TIME=%0t ACTUAL_COUNT=%0d",
                  $time, rd_data.count);
 
         mon2sb.put(rd_data);
+
     end
+
 endtask
 
 
