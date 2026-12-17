@@ -211,11 +211,11 @@ The scoreboard reports:
 A successful verification run should have:
 
 ```text
-Data verified = 200
+Data verified = 1000
 Data failed   = 0
 ```
 
-The above is the expected scoreboard result when all 200 comparisons pass, not a claim that every simulation run has already produced this result.
+The above is the expected scoreboard result when all 1000 comparisons pass, not a claim that every simulation run has already produced this result.
 
 ## Key Learning Outcomes
 
@@ -260,6 +260,10 @@ Loadable_up_down_counter/
 [Loadable Up-Down Counter – GitHub](https://github.com/naveenbitsathy-ece/Loadable_up_down_counter)
 
 ---
+
+## About owner
+
+[Naveenraj – GitHub](https://www.linkedin.com/in/naveenraj07/)
 
 **Project:** Verification of 4-Bit Synchronous Loadable Up-Down Counter  
 **HDL:** Verilog and SystemVerilog  
