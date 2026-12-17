@@ -24,7 +24,7 @@ module top;
 
     initial begin
         if ($test$plusargs("TEST1")) begin
-            no_of_transactions = 200;
+            no_of_transactions = 1000;
             t_h = new(DUV_IF, DUV_IF, DUV_IF);
             t_h.build();
             t_h.run();
