@@ -1,6 +1,6 @@
 package count_pkg;
 
-
+    int no_of_transactions;
     `include "count_trans.sv"
     `include "count_gen.sv"
     `include "count_driver.sv"
