@@ -27,7 +27,7 @@ endclocking
 
 // Read monitor clocking block
 clocking rd_cb@(posedge clock);
-default input #1 output #1;
+default input #0 output #1;
 input count;
 endclocking
 
@@ -41,3 +41,4 @@ modport WR_MON (clocking wr_cb);
 modport RD_MON (clocking rd_cb);
 
 endinterface
+
